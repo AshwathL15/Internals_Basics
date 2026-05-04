@@ -1,0 +1,18 @@
+{
+    "experiment_name": "mediqueue-wait-time-min",
+    "models": [
+        {
+            "name": "RandomForest",
+            "mae": 10.954379999999984,
+            "rmse": 12.41072427596389
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 8.647860297759866,
+            "rmse": 10.271201486201898
+        }
+    ],
+    "best_model": "GradientBoosting",
+    "best_metric_name": "mae",
+    "best_metric_value": 8.647860297759866
+}

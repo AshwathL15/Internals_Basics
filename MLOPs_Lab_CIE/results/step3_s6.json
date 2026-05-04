@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "mediqueue-wait-time-min-predictor",
+    "version": 1,
+    "run_id": "480a0a8b868c4fa3a7eb198b5c11bae9",
+    "source_metric": "mae",
+    "source_metric_value": 8.647860297759866
+}
